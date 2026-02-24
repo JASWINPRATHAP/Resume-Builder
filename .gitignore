@@ -1,0 +1,49 @@
+# AI Resume Builder - Git Ignore File
+
+# XAMPP / Server files
+.htpasswd
+*.log
+
+# Database backups
+*.sql.bak
+*.sql.gz
+
+# Environment variables
+.env
+.env.local
+
+# Uploaded files
+assets/images/uploads/*
+!assets/images/.gitkeep
+portfolio/*.html
+!portfolio/.gitkeep
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# PHP
+vendor/
+composer.lock
+
+# Logs
+logs/
+*.log
+
+# Backup files
+*.bak
+*.backup
+*~
+
